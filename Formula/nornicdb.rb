@@ -4,21 +4,21 @@ require "yaml"
 class Nornicdb < Formula
   desc "Graph, vector, and historical truth in one database"
   homepage "https://github.com/orneryd/NornicDB"
-  url "https://github.com/orneryd/NornicDB/releases/download/v1.5.1/nornicdb-darwin-arm64.tar.gz"
-  sha256 "801a6d366d39c6fb244d3986c5ea3db04cfb711848c63268a5fbc8ca23963862"
+  url "https://github.com/orneryd/NornicDB/releases/download/v1.5.4/nornicdb-darwin-arm64.tar.gz"
+  sha256 "e00baf86731672cfcb75d51be69d64883a3102958ddd9fb6101ba0a4fd071c68"
   license "MIT"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/orneryd/NornicDB/releases/download/v1.5.1/nornicdb-darwin-arm64.tar.gz"
-      sha256 "801a6d366d39c6fb244d3986c5ea3db04cfb711848c63268a5fbc8ca23963862"
+      url "https://github.com/orneryd/NornicDB/releases/download/v1.5.4/nornicdb-darwin-arm64.tar.gz"
+      sha256 "e00baf86731672cfcb75d51be69d64883a3102958ddd9fb6101ba0a4fd071c68"
     end
 
     on_intel do
-      url "https://github.com/orneryd/NornicDB/releases/download/v1.5.1/nornicdb-darwin-amd64.tar.gz"
-      sha256 "fd7c44bcd674bd40881515e00bfccb00da60b99ccf6361a8f195f22698341f02"
+      url "https://github.com/orneryd/NornicDB/releases/download/v1.5.4/nornicdb-darwin-amd64.tar.gz"
+      sha256 "41b2fbf55984573073a918d49f7653e8f604b5eb0152c97cce117df12bcc8cb4"
     end
   end
 
