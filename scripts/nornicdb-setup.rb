@@ -180,13 +180,19 @@ class NornicdbSetup
       database["encryption_password"] = setup[:encryption_password]
     end
 
+    server_auth = if setup[:auth_enabled]
+      "#{setup[:admin_username]}:#{setup[:admin_password]}"
+    else
+      "none"
+    end
+
     {
       "server"           => {
         "host"      => "127.0.0.1",
         "http_port" => 7474,
         "bolt_port" => 7687,
         "data_dir"  => (var/"nornicdb").to_s,
-        "auth"      => setup[:auth_enabled] ? "#{setup[:admin_username]}:#{setup[:admin_password]}" : "none",
+        "auth"      => server_auth,
       },
       "auth"             => {
         "enabled"    => setup[:auth_enabled],
