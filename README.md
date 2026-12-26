@@ -10,7 +10,7 @@ brew install nornicdb
 ```
 
 During `brew install`, the formula runs a first-run setup wizard from
-`post_install`. It asks for the same normal choices as the macOS first-run
+`post_install_steps`. It asks for the same normal choices as the macOS first-run
 wizard:
 
 - Basic, Standard, or Advanced profile

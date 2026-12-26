@@ -17,5 +17,8 @@ jobs:
       - name: Set up Homebrew
         uses: Homebrew/actions/setup-homebrew@main
 
+      - name: Test first-run setup
+        run: /usr/bin/ruby test/nornicdb_setup_test.rb
+
       - name: Run brew test-bot
         run: brew test-bot --only-tap-syntax
